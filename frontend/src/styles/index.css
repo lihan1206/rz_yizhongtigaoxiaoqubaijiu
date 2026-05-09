@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-soft: linear-gradient(135deg, #f7fbff 0%, #eef5ff 45%, #f9fbf8 100%);
+  --card-shadow: 0 16px 40px rgba(24, 56, 106, 0.08);
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: var(--bg-soft);
+  color: #1e293b;
+}
+
+.surface-card {
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: var(--card-shadow);
+  border: 1px solid rgba(30, 64, 175, 0.08);
+}
+
+.main-layout .ant-layout-sider {
+  border-right: 1px solid rgba(30, 64, 175, 0.12);
+}
+
+.main-layout .ant-menu-item {
+  margin-block: 6px;
+  border-radius: 10px;
+}
